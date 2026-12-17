@@ -74,3 +74,6 @@ TH4. Hàng DG-111, DG-222; gọi roi_hang("DG-999") (không có trong hàng)
 - **Tìm node có giá trị `value`:** $O(n)$ — Trường hợp xấu nhất phải duyệt tuần tự qua cả $n$ node từ đầu đến cuối hàng khi phần tử nằm ở cuối hoặc không tồn tại.
 - **Gỡ node đó (đã biết node đứng trước):** $O(1)$ — Chỉ cần thực hiện vài phép cập nhật con trỏ liên kết (`head`, `tail`, `.next`) và giảm `_size`, không phụ thuộc vào $n$.
 - **Đổi sang danh sách liên kết đôi:** Độ phức tạp tổng thể của `roi_hang` **không giảm** (vẫn là $O(n)$), vì dù thao tác gỡ node không cần biến `prev` đi kèm, bước tìm node có giá trị `value` vẫn phải duyệt tuyến tính tối đa $n$ phần tử trong trường hợp xấu nhất.
+
+
+Thông tin đoạn chat gemini:https://share.gemini.google/NlVVqWvhFf7X
